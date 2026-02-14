@@ -1,0 +1,30 @@
+{
+    "toolbar": {
+        "code_actions": true,
+    },
+    "show_whitespaces": "none",
+    "minimap": {
+        "max_width_columns": 100,
+    },
+    "buffer_font_family": "JetBrainsMono Nerd Font Mono",
+    "vim_mode": true,
+    "ui_font_size": 16,
+    "buffer_font_size": 15,
+    "theme": {
+        "mode": "dark",
+        "light": "Gruvbox Light Soft",
+        "dark": "VSCode Dark Modern",
+    },
+    "autosave": {
+        "after_delay": {
+            "milliseconds": 5000,
+        },
+    },
+    "tab_size": 4,
+    "languages": {
+        "JavaScript": {
+            "formatter": "prettier",
+            "format_on_save": "on",
+        },
+    },
+}

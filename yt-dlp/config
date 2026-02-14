@@ -1,0 +1,9 @@
+# Extract audio
+# -x
+
+# Copy the mtime
+--mtime
+
+# Download path
+-o /mnt/D/archive/video/youtube/%(title)s.%(ext)s
+
