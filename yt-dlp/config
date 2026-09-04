@@ -1,9 +1,16 @@
 # Extract audio
-# -x
+-x
+--audio-format m4a
 
 # Copy the mtime
 --mtime
 
+# By default works only with Deno
+--js-runtimes node
+
+# Brave is not supported
+--cookies-from-browser firefox
+
 # Download path
--o /mnt/D/archive/video/youtube/%(title)s.%(ext)s
+-o /mnt/D/downloads/yt-dlp/audio/%(playlist_index)s.%(title)s.%(ext)s
 

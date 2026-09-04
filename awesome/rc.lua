@@ -165,7 +165,7 @@ end)
 awful.spawn.with_shell("xrandr --output DP-2 --mode 1920x1080 --rate 165")
 awful.spawn.with_shell("xrandr --output DP-0 --right-of DP-2 --mode 1920x1080 --rate 165")
 awful.spawn.with_shell("setxkbmap -layout 'us,ru' -option 'grp:alt_shift_toggle'")
-awful.spawn.with_shell("xinput set-prop 13 'libinput Accel Profile Enabled' 0, 1, 0")
+awful.spawn.with_shell("xinput set-prop 15 'libinput Accel Profile Enabled' 0, 1, 0")
 awful.spawn.with_shell("wpctl set-volume @DEFAULT_AUDIO_SINK@ 0.8")
 awful.spawn.with_shell("picom --backend glx --config ~/.config/picom/picom.conf -b")
 
